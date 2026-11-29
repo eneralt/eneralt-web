@@ -19,3 +19,6 @@ Sitio de **Eneralt** publicado en Cloudflare (Worker `eneralt`), con el catálog
 ## Ligas útiles
 - Estado: `https://eneralt.mx/ml/estado?key=TU_SETUP_KEY`
 - Actualizar ya: `https://eneralt.mx/ml/actualizar?key=TU_SETUP_KEY`
+
+## Cambios a la página
+No subir cambios directo en Cloudflare → Deployments: reemplazaría el Worker sin la sincronización. Subir los archivos a `public/` en GitHub; Cloudflare publica solo.

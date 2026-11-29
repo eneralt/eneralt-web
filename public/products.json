@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-11-29T16:36:22-06:00",
- "fuente": "Mercado Libre · ENERALT-MOVILIDAD SUSTENTABLE (publicaciones activas)",
- "total": 54,
+ "actualizado": "2026-11-29T16:40:39-06:00",
+ "fuente": "Mercado Libre · ENERALT-MOVILIDAD SUSTENTABLE (publicados en la tienda)",
+ "total": 36,
  "productos": [
   {
    "titulo": "Filtro primario reductor LPG",
@@ -40,15 +40,6 @@
    "descripcion": ""
   },
   {
-   "titulo": "Aceite Raloy 20w50 Jaso Ma2 Motocicleta 4t Mineral Api Sl",
-   "codigo": "ACRAM20W50PMYCC1",
-   "categoria": "otros",
-   "precio": 290,
-   "url": "https://articulo.mercadolibre.com.mx/MLM-2074871389-aceite-raloy-20w50-jaso-ma2-motocicleta-4t-mineral-api-sl-_JM",
-   "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_936321-MLA99833755911_112025-E.webp",
-   "descripcion": ""
-  },
-  {
    "titulo": "Tanque gas LP toroidal interno 34 lts (27 lts eq) 565/180, incluye multiválvula",
    "codigo": "TNGLPTI34565",
    "categoria": "glp",
@@ -73,15 +64,6 @@
    "precio": 400,
    "url": "https://www.mercadolibre.com.mx/kit-de-reacondicionamiento-reductor-glp-at09-nordic/up/MLMU3975011664",
    "imagen": "img/p122.webp",
-   "descripcion": ""
-  },
-  {
-   "titulo": "Aceite 5w30 Sintético Dexos Raloy Litro",
-   "codigo": "AC5W30SDR",
-   "categoria": "otros",
-   "precio": 250,
-   "url": "https://articulo.mercadolibre.com.mx/MLM-3110251856-aceite-5w30-sintetico-dexos-raloy-litro-_JM",
-   "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_884967-MLA103478588404_012026-E.webp",
    "descripcion": ""
   },
   {
@@ -151,7 +133,7 @@
    "titulo": "Multiválvula AT02 Sprint h180/190 30°",
    "codigo": "MVAT0208.1",
    "categoria": "glp",
-   "precio": 1625.25,
+   "precio": 1625,
    "url": "https://www.mercadolibre.com.mx/multivalvula-at02-sprint-lpgh180190-30/up/MLMU3925335217",
    "imagen": "img/p119.webp",
    "descripcion": ""
@@ -344,150 +326,6 @@
    "url": "https://www.mercadolibre.com.mx/kit-mantenimiento-reductor-cng-at04/up/MLMU3965450714",
    "imagen": "img/ml-mlmu3965450714.webp",
    "descripcion": "Kit de reparación con diafragmas y empaques para reductor de gas natural Tomasetto AT04."
-  },
-  {
-   "titulo": "Multiválvulas At02 Sprint Lpg Mvat0205.1",
-   "codigo": "MVLAT02205.1",
-   "categoria": "glp",
-   "precio": 1650,
-   "url": "https://articulo.mercadolibre.com.mx/MLM-3016991110-multivalvulas-at02-sprint-lpg-mvat0205-1-_JM",
-   "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_908032-MLM75865837667_042024-E.webp",
-   "descripcion": ""
-  },
-  {
-   "titulo": "Manometro Gnc Optico Mt206e",
-   "codigo": "MANGNCOPMT206E",
-   "categoria": "gnc",
-   "precio": 360.95,
-   "url": "https://articulo.mercadolibre.com.mx/MLM-3571114318-manometro-gnc-optico-mt206e-_JM",
-   "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_998173-MLM82330573080_022025-E.webp",
-   "descripcion": ""
-  },
-  {
-   "titulo": "Reductor Gnv Ig501 - Zeus Igt Motors",
-   "codigo": "RDGNVIG501",
-   "categoria": "gnc",
-   "precio": 2017.7,
-   "url": "https://articulo.mercadolibre.com.mx/MLM-2831089194-reductor-gnv-ig501-zeus-igt-motors-_JM",
-   "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_970823-MLM84661848269_052025-E.webp",
-   "descripcion": ""
-  },
-  {
-   "titulo": "Kit Mantenimiento Reductor Glp At09 Artic",
-   "codigo": "RGAT2091",
-   "categoria": "glp",
-   "precio": 400,
-   "url": "https://articulo.mercadolibre.com.mx/MLM-2935075281-kit-mantenimiento-reductor-glp-at09-artic-_JM",
-   "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_931153-MLM111758414257_052026-E.webp",
-   "descripcion": ""
-  },
-  {
-   "titulo": "Tubo Alta Presion-rec/9vc 6mm Para Gnv Natural Marca Faro",
-   "codigo": "451TR006/B",
-   "categoria": "gnc",
-   "precio": 480,
-   "url": "https://articulo.mercadolibre.com.mx/MLM-4977347306-tubo-alta-presion-rec-9vc-6mm-para-gnv-natural-marca-faro-_JM",
-   "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_706113-MLM108424187201_032026-E.webp",
-   "descripcion": ""
-  },
-  {
-   "titulo": "Scooter Eléctrica Ev-tech 1200w Blanco Y Rojo Alpha",
-   "codigo": "scooterelectrica1200W",
-   "categoria": "ev",
-   "precio": 41000,
-   "url": "https://articulo.mercadolibre.com.mx/MLM-2743654173-scooter-electrica-ev-tech-1200w-blanco-y-rojo-alpha-_JM",
-   "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_909995-MLM106666459262_022026-E.webp",
-   "descripcion": ""
-  },
-  {
-   "titulo": "Cable Electrico Amp Minitimer M",
-   "codigo": "CBELAMPMIM01",
-   "categoria": "ambos",
-   "precio": 144.67,
-   "url": "https://articulo.mercadolibre.com.mx/MLM-3572464410-cable-electrico-amp-minitimer-m-_JM",
-   "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_798123-MLM82639584925_022025-E.webp",
-   "descripcion": ""
-  },
-  {
-   "titulo": "Emulador Nivel Combustible Eg-",
-   "codigo": "EMNVCMEG01",
-   "categoria": "ambos",
-   "precio": 599.86,
-   "url": "https://articulo.mercadolibre.com.mx/MLM-3570857554-emulador-nivel-combustible-eg-_JM",
-   "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_971056-MLM82615207857_022025-E.webp",
-   "descripcion": ""
-  },
-  {
-   "titulo": "Manometro Cng Gauge Gas Natural Gnv",
-   "codigo": "MANCNGGNGNV01",
-   "categoria": "gnc",
-   "precio": 550,
-   "url": "https://articulo.mercadolibre.com.mx/MLM-2861763870-manometro-cng-gauge-gas-natural-gnv-_JM",
-   "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_893617-MLM74398629411_022024-E.webp",
-   "descripcion": ""
-  },
-  {
-   "titulo": "Racore M12x1 Junta Conica Ø6",
-   "codigo": "RAEM12X1JC6",
-   "categoria": "ambos",
-   "precio": 35,
-   "url": "https://articulo.mercadolibre.com.mx/MLM-2245784413-racore-m12x1-junta-conica-6-_JM",
-   "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_761980-MLM82716282501_022025-E.webp",
-   "descripcion": ""
-  },
-  {
-   "titulo": "Kit Gas Natural Igt Titan Diesel Dual Fuel",
-   "codigo": "KTGNIGTTDDF01",
-   "categoria": "gnc",
-   "precio": 22620,
-   "url": "https://articulo.mercadolibre.com.mx/MLM-2831115570-kit-gas-natural-igt-titan-diesel-dual-fuel-_JM",
-   "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_869356-MLM74328109391_012024-E.webp",
-   "descripcion": ""
-  },
-  {
-   "titulo": "Distribuidor Gas 4 Cil Inyector",
-   "codigo": "DTG4CLIY",
-   "categoria": "ambos",
-   "precio": 72.04,
-   "url": "https://articulo.mercadolibre.com.mx/MLM-3571075636-distribuidor-gas-4-cil-inyector-_JM",
-   "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_842402-MLM90000636787_082025-E.webp",
-   "descripcion": ""
-  },
-  {
-   "titulo": "Kit Electromecánico 8 Cilindros Gnv Directa",
-   "codigo": "KTGNV8CLDIR60",
-   "categoria": "gnc",
-   "precio": 26622,
-   "url": "https://articulo.mercadolibre.com.mx/MLM-2269000779-kit-electromecanico-8-cilindros-gnv-directa-_JM",
-   "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_682800-MLM83392822599_032025-E.webp",
-   "descripcion": ""
-  },
-  {
-   "titulo": "Reductor Tomasetto Gas Natural At12 Standard (250 Hp)",
-   "codigo": "",
-   "categoria": "gnc",
-   "precio": 2200,
-   "url": "https://articulo.mercadolibre.com.mx/MLM-2861697662-reductor-tomasetto-gas-natural-at12-standard-250-hp-_JM",
-   "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_725160-MLM74398374803_022024-E.webp",
-   "descripcion": ""
-  },
-  {
-   "titulo": "Tanque Gas Lp Toroidal Externo 73lts (58lts Eq) Marca Step",
-   "codigo": "ST02720073L020",
-   "categoria": "glp",
-   "precio": 6900,
-   "url": "https://articulo.mercadolibre.com.mx/MLM-4711918502-tanque-gas-lp-toroidal-externo-73lts-58lts-eq-marca-step-_JM",
-   "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_701465-MLM105318091582_012026-E.webp",
-   "descripcion": ""
-  },
-  {
-   "titulo": "Valvula Cilindro Gnc Alfa 1 1/8",
-   "codigo": "VLCLGNCA1-1/8",
-   "categoria": "gnc",
-   "precio": 1129.07,
-   "url": "https://articulo.mercadolibre.com.mx/MLM-3570969986-valvula-cilindro-gnc-alfa-1-1-8-_JM",
-   "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_687797-MLM82613818993_022025-E.webp",
-   "descripcion": ""
   }
  ]
 }

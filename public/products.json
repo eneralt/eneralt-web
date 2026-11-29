@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-11-29T16:45:52-06:00",
+ "actualizado": "2026-11-29T17:16:00-06:00",
  "fuente": "Mercado Libre · ENERALT-MOVILIDAD SUSTENTABLE (publicados en la tienda)",
- "total": 38,
+ "total": 39,
  "productos": [
   {
    "titulo": "Filtro primario reductor LPG",
@@ -343,6 +343,15 @@
    "precio": 250,
    "url": "https://articulo.mercadolibre.com.mx/MLM-3110251856-aceite-5w30-sintetico-dexos-raloy-litro-_JM",
    "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_884967-MLA103478588404_012026-E.webp",
+   "descripcion": ""
+  },
+  {
+   "titulo": "Tambo de aceite lubricante industrial Raloy 200 litros",
+   "codigo": "",
+   "categoria": "otros",
+   "precio": 16500,
+   "url": "https://articulo.mercadolibre.com.mx/MLM-6674992920-tambo-de-aceite-lubricante-industrial-raloy-200-litros-_JM",
+   "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_694427-MLM122739676851_112026-E.webp",
    "descripcion": ""
   }
  ]

@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-11-29T16:40:39-06:00",
+ "actualizado": "2026-11-29T16:45:52-06:00",
  "fuente": "Mercado Libre · ENERALT-MOVILIDAD SUSTENTABLE (publicados en la tienda)",
- "total": 36,
+ "total": 38,
  "productos": [
   {
    "titulo": "Filtro primario reductor LPG",
@@ -326,6 +326,24 @@
    "url": "https://www.mercadolibre.com.mx/kit-mantenimiento-reductor-cng-at04/up/MLMU3965450714",
    "imagen": "img/ml-mlmu3965450714.webp",
    "descripcion": "Kit de reparación con diafragmas y empaques para reductor de gas natural Tomasetto AT04."
+  },
+  {
+   "titulo": "Aceite Raloy 20W50 JASO MA2 para motocicleta 4T mineral API SL",
+   "codigo": "ACRAM20W50PMYCC1",
+   "categoria": "otros",
+   "precio": 290,
+   "url": "https://www.mercadolibre.com.mx/aceite-raloy-20w50-jaso-ma2-motocicleta-4t-mineral-api-sl/p/MLM24730677",
+   "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_936321-MLA99833755911_112025-E.webp",
+   "descripcion": ""
+  },
+  {
+   "titulo": "Aceite Raloy 5W30 sintético Dexos (1 litro)",
+   "codigo": "AC5W30SDR",
+   "categoria": "otros",
+   "precio": 250,
+   "url": "https://articulo.mercadolibre.com.mx/MLM-3110251856-aceite-5w30-sintetico-dexos-raloy-litro-_JM",
+   "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_884967-MLA103478588404_012026-E.webp",
+   "descripcion": ""
   }
  ]
 }

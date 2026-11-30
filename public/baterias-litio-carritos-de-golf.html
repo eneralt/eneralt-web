@@ -1110,5 +1110,70 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'){const o=document.qu
 addEventListener('hashchange',go);go();
 }
 </script>
+
+<style>
+.mp-ov{position:fixed;inset:0;background:rgba(5,15,10,.6);display:none;align-items:center;justify-content:center;padding:16px;z-index:1000}
+.mp-ov.on{display:flex}
+.mp-box{background:var(--card);color:var(--ink);border-radius:20px;max-width:460px;width:100%;max-height:92vh;overflow:auto;padding:22px 20px;box-shadow:0 24px 60px rgba(0,0,0,.35);position:relative}
+.mp-box h3{margin:0 0 4px;font-size:1.25rem}.mp-box p{margin:0 0 14px;color:var(--mute);font-size:.92rem;line-height:1.45}
+.mp-x{position:absolute;top:10px;right:12px;background:none;border:0;font-size:26px;line-height:1;cursor:pointer;color:var(--mute)}
+.mp-sum{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:0 0 14px;font-size:.9rem}
+.mp-sum b{font-size:1.15rem}
+.mp-f{display:grid;gap:10px}.mp-f label{display:grid;gap:4px;font-weight:700;font-size:.85rem}
+.mp-f input{font:inherit;padding:11px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.mp-f input[aria-invalid=true]{border-color:#d93025}
+.mp-err{color:#d93025;font-size:.85rem;min-height:1em;margin:0}
+.mp-legal{font-size:.75rem;color:var(--mute);margin:4px 0 0}
+.mp-go{background:#009ee3;color:#fff;width:100%}.mp-wa{background:#25d366;color:#08311a;width:100%}
+.mp-ok{display:grid;gap:10px;text-align:center}.mp-ok .ic{font-size:40px}
+</style>
+<div class="mp-ov" id="mp-ov" role="dialog" aria-modal="true" aria-labelledby="mp-t" hidden>
+ <div class="mp-box">
+  <button class="mp-x" type="button" aria-label="Cerrar" data-mp-close>&times;</button>
+  <div id="mp-s1">
+   <h3 id="mp-t">Pago con tarjeta · Mercado Pago</h3>
+   <p>Déjanos tus datos para darte seguimiento y agendar la instalación. Después te llevamos al pago seguro de Mercado Pago.</p>
+   <div class="mp-sum">Kit de litio para carro de golf con instalación<br><b>$45,833.34</b> IVA y comisión incluidos · 12 pagos de $3,819.45 con tarjeta de crédito</div>
+   <form class="mp-f" id="mp-f" novalidate>
+    <label>Nombre completo<input name="n" autocomplete="name" required></label>
+    <label>Teléfono / WhatsApp (10 dígitos)<input name="t" type="tel" inputmode="tel" autocomplete="tel" required></label>
+    <label>Correo electrónico<input name="e" type="email" autocomplete="email" required></label>
+    <label>Ciudad<input name="c" autocomplete="address-level2"></label>
+    <label>Marca y modelo del carro de golf (opcional)<input name="m"></label>
+    <p class="mp-err" id="mp-err" role="alert"></p>
+    <button class="btn mp-go" type="submit">Continuar al pago</button>
+    <p class="mp-legal">Al continuar se abrirá WhatsApp para enviarnos tus datos. Consulta nuestro <a href="/aviso-de-privacidad">aviso de privacidad</a>.</p>
+   </form>
+  </div>
+  <div id="mp-s2" class="mp-ok" hidden>
+   <div class="ic">✅</div>
+   <h3>¡Gracias! Último paso</h3>
+   <p>Envía el mensaje de WhatsApp con tus datos y completa tu pago en Mercado Pago.</p>
+   <a class="btn mp-wa" id="mp-wa" href="#" target="_blank" rel="noopener">1 · Enviar mis datos por WhatsApp</a>
+   <a class="btn mp-go" id="mp-pay" href="https://mpago.li/2k3York" rel="noopener">2 · Pagar con tarjeta en Mercado Pago</a>
+  </div>
+ </div>
+</div>
+<script>
+(()=>{const PAY='https://mpago.li/2k3York',WA='525519495778';
+const ov=document.getElementById('mp-ov'),f=document.getElementById('mp-f'),err=document.getElementById('mp-err'),s1=document.getElementById('mp-s1'),s2=document.getElementById('mp-s2'),wa=document.getElementById('mp-wa');
+const open=()=>{s1.hidden=false;s2.hidden=true;err.textContent='';ov.hidden=false;ov.classList.add('on');setTimeout(()=>f.n.focus(),50)};
+const close=()=>{ov.classList.remove('on');ov.hidden=true};
+document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[href="'+PAY+'"]');if(!a||a.id==='mp-pay')return;e.preventDefault();e.stopPropagation();open()},true);
+ov.addEventListener('click',e=>{if(e.target===ov||e.target.closest('[data-mp-close]'))close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!ov.hidden)close()});
+f.addEventListener('submit',e=>{e.preventDefault();
+ const v=k=>f[k].value.trim(),tel=v('t').replace(/\D/g,'');
+ [...f.elements].forEach(i=>i.removeAttribute&&i.removeAttribute('aria-invalid'));
+ let bad=null;if(v('n').length<3)bad=['n','Escribe tu nombre completo.'];else if(tel.length<10)bad=['t','Escribe un teléfono de 10 dígitos.'];else if(!/^\S+@\S+\.\S+$/.test(v('e')))bad=['e','Escribe un correo válido.'];
+ if(bad){f[bad[0]].setAttribute('aria-invalid','true');err.textContent=bad[1];f[bad[0]].focus();return}
+ const msg=`Hola Eneralt, voy a pagar con tarjeta (Mercado Pago, 12 meses) el kit de litio para carro de golf: $45,833.34 IVA y comisión incluidos.\nNombre: ${v('n')}\nTeléfono: ${tel}\nCorreo: ${v('e')}\nCiudad: ${v('c')||'-'}\nCarro de golf: ${v('m')||'-'}`;
+ const url='https://wa.me/'+WA+'?text='+encodeURIComponent(msg);wa.href=url;
+ s1.hidden=true;s2.hidden=false;
+ let w=null;try{w=window.open(url,'_blank');if(w)w.opener=null}catch(_){}
+ if(w){wa.textContent='1 · WhatsApp abierto ✓ (vuelve a enviarlo aquí si no salió)'}
+});
+})();
+</script>
 </body>
 </html>

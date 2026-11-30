@@ -1,0 +1,11 @@
+{
+ "actualizado": "2026-11-30",
+ "gasolina_magna": 23.69,
+ "gas_lp": 10.91,
+ "gnv": 12.60,
+ "notas": {
+  "gasolina_magna": "Promedio nacional de gasolina regular reportado por Profeco (semana del 3 al 9 de noviembre de 2026).",
+  "gas_lp": "Precio máximo por litro en la Ciudad de México publicado por la CNE (noviembre de 2026).",
+  "gnv": "Precio promedio nacional por litro equivalente de gasolina (PETROIntelligence, 2026)."
+ }
+}

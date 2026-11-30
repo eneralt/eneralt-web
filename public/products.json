@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-11-29T17:22:15-06:00",
+ "actualizado": "2026-11-29T19:03:29-06:00",
  "fuente": "Mercado Libre · ENERALT-MOVILIDAD SUSTENTABLE (publicados en la tienda)",
- "total": 39,
+ "total": 41,
  "productos": [
   {
    "titulo": "Filtro primario reductor LPG",
@@ -341,7 +341,7 @@
    "codigo": "AC5W30SDR",
    "categoria": "otros",
    "precio": 250,
-   "url": "https://articulo.mercadolibre.com.mx/MLM-3110251856-aceite-5w30-sintetico-dexos-raloy-litro-_JM",
+   "url": "https://www.mercadolibre.com.mx/aceite-5w30-sintetico-dexos-raloy-litro/p/MLM27219269",
    "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_884967-MLA103478588404_012026-E.webp",
    "descripcion": ""
   },
@@ -350,8 +350,26 @@
    "codigo": "",
    "categoria": "otros",
    "precio": 18500,
-   "url": "https://articulo.mercadolibre.com.mx/MLM-6674992920-tambo-de-aceite-lubricante-industrial-raloy-200-litros-_JM",
+   "url": "https://www.mercadolibre.com.mx/tambo-de-aceite-lubricante-industrial-raloy-200-litros/up/MLMU6045692585",
    "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_694427-MLM122739676851_112026-E.webp",
+   "descripcion": ""
+  },
+  {
+   "titulo": "Filtro EG-Spinner GNC/LPG 12/12",
+   "codigo": "FLEGSGNCLPG12.12",
+   "categoria": "ambos",
+   "precio": 404.79,
+   "url": "https://www.mercadolibre.com.mx/filtro-eg-spinner-gnclpg-1212/up/MLMU3032508872",
+   "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_947731-MLM82638570241_022025-E.webp",
+   "descripcion": ""
+  },
+  {
+   "titulo": "Tubo de venteo metano Vale",
+   "codigo": "TUBVMV01",
+   "categoria": "gnc",
+   "precio": 123.38,
+   "url": "https://www.mercadolibre.com.mx/tubo-de-venteo-metano-vale/up/MLMU421871363",
+   "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_895512-MLM72340126261_102023-E.webp",
    "descripcion": ""
   }
  ]

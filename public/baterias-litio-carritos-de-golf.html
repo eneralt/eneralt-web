@@ -1138,7 +1138,8 @@ addEventListener('hashchange',go);go();
     <label>Nombre completo<input name="n" autocomplete="name" required></label>
     <label>Teléfono / WhatsApp (10 dígitos)<input name="t" type="tel" inputmode="tel" autocomplete="tel" required></label>
     <label>Correo electrónico<input name="e" type="email" autocomplete="email" required></label>
-    <label>Ciudad<input name="c" autocomplete="address-level2"></label>
+    <label>Lugar donde se realizará el servicio (dirección)<input name="d" autocomplete="street-address" placeholder="Calle, número, colonia, club o fraccionamiento" required></label>
+    <label>Ciudad y estado<input name="c" autocomplete="address-level2"></label>
     <label>Marca y modelo del carro de golf (opcional)<input name="m"></label>
     <p class="mp-err" id="mp-err" role="alert"></p>
     <button class="btn mp-go" type="submit">Continuar al pago</button>
@@ -1165,9 +1166,9 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!ov.hidden)close()}
 f.addEventListener('submit',e=>{e.preventDefault();
  const v=k=>f[k].value.trim(),tel=v('t').replace(/\D/g,'');
  [...f.elements].forEach(i=>i.removeAttribute&&i.removeAttribute('aria-invalid'));
- let bad=null;if(v('n').length<3)bad=['n','Escribe tu nombre completo.'];else if(tel.length<10)bad=['t','Escribe un teléfono de 10 dígitos.'];else if(!/^\S+@\S+\.\S+$/.test(v('e')))bad=['e','Escribe un correo válido.'];
+ let bad=null;if(v('n').length<3)bad=['n','Escribe tu nombre completo.'];else if(tel.length<10)bad=['t','Escribe un teléfono de 10 dígitos.'];else if(!/^\S+@\S+\.\S+$/.test(v('e')))bad=['e','Escribe un correo válido.'];else if(v('d').length<8)bad=['d','Escribe la dirección donde se realizará el servicio.'];
  if(bad){f[bad[0]].setAttribute('aria-invalid','true');err.textContent=bad[1];f[bad[0]].focus();return}
- const msg=`Hola Eneralt, voy a pagar con tarjeta (Mercado Pago, 12 meses) el kit de litio para carro de golf: $45,833.34 IVA y comisión incluidos.\nNombre: ${v('n')}\nTeléfono: ${tel}\nCorreo: ${v('e')}\nCiudad: ${v('c')||'-'}\nCarro de golf: ${v('m')||'-'}`;
+ const msg=`Hola Eneralt, voy a pagar con tarjeta (Mercado Pago, 12 meses) el kit de litio para carro de golf: $45,833.34 IVA y comisión incluidos.\nNombre: ${v('n')}\nTeléfono: ${tel}\nCorreo: ${v('e')}\nLugar del servicio: ${v('d')}\nCiudad: ${v('c')||'-'}\nCarro de golf: ${v('m')||'-'}`;
  const url='https://wa.me/'+WA+'?text='+encodeURIComponent(msg);wa.href=url;
  s1.hidden=true;s2.hidden=false;
  let w=null;try{w=window.open(url,'_blank');if(w)w.opener=null}catch(_){}

@@ -10,7 +10,9 @@
    "precio": 99,
    "url": "https://www.mercadolibre.com.mx/filtro-primario-para-reductor-gas-lp/up/MLMU403793084",
    "imagen": "img/p116.webp",
-   "descripcion": "Realiza un mantenimiento preventivo confiable con el kit original Tomasetto Achille para reductores de GLP. Ideal para conservar el rendimiento del sistema de gas, este conjunto de piezas te permite mantener tu reductor en condiciones optimas, mejorando su fun"
+   "descripcion": "Realiza un mantenimiento preventivo confiable con el kit original Tomasetto Achille para reductores de GLP. Ideal para conservar el rendimiento del sistema de gas, este conjunto de piezas te permite mantener tu reductor en condiciones optimas, mejorando su fun",
+   "titulo_en": "LPG reducer primary filter",
+   "descripcion_en": "Carry out reliable preventive maintenance with the original Tomasetto Achille kit for LPG reducers. Ideal for preserving gas system performance, this set of parts keeps your reducer in optimal condition, improving its operation"
   },
   {
    "titulo": "Tubería de alta presión 6 mm Cngauge",
@@ -19,7 +21,9 @@
    "precio": 315.2,
    "url": "https://www.mercadolibre.com.mx/tuberia-de-alta-presion-6mm-marca-cngauge-gnv/up/MLMU3830253729",
    "imagen": "img/ml-mlmu3830253729.webp",
-   "descripcion": "Tubería de alta presión de 6 mm para instalaciones vehiculares de gas natural (GNV)."
+   "descripcion": "Tubería de alta presión de 6 mm para instalaciones vehiculares de gas natural (GNV).",
+   "titulo_en": "Cngauge 6 mm high-pressure tubing",
+   "descripcion_en": "6 mm high-pressure tubing for natural gas vehicle (CNG) installations."
   },
   {
    "titulo": "Tanque cilíndrico GLP 80 lts con multiválvula Step",
@@ -28,7 +32,9 @@
    "precio": 5500.56,
    "url": "https://www.mercadolibre.com.mx/tanque-cilindrico-de-gas-lp-80-lts-con-multivalvula-step/up/MLMU414143779",
    "imagen": "img/ml-mlmu414143779.webp",
-   "descripcion": "Tanque cilíndrico de 80 litros para gas LP vehicular, incluye multiválvula Step y accesorios."
+   "descripcion": "Tanque cilíndrico de 80 litros para gas LP vehicular, incluye multiválvula Step y accesorios.",
+   "titulo_en": "80 L cylindrical LPG tank with Step multivalve",
+   "descripcion_en": "80-liter cylindrical tank for vehicle LPG, includes Step multivalve and accessories."
   },
   {
    "titulo": "Sensor de nivel tipo 1090 T.A.",
@@ -37,7 +43,8 @@
    "precio": 258.18,
    "url": "https://www.mercadolibre.com.mx/sensor-de-nivel-glp-tipo-1090/up/MLMU3832404605",
    "imagen": "img/p72.webp",
-   "descripcion": ""
+   "descripcion": "",
+   "titulo_en": "1090 T.A. level sensor"
   },
   {
    "titulo": "Tanque gas LP toroidal interno 34 lts (27 lts eq) 565/180, incluye multiválvula",
@@ -46,7 +53,8 @@
    "precio": 4500,
    "url": "https://www.mercadolibre.com.mx/tanque-gas-lp-toroidal-interno-34lts-27lts-eq-565180/up/MLMU3933979281",
    "imagen": "img/p111.webp",
-   "descripcion": ""
+   "descripcion": "",
+   "titulo_en": "34 L internal toroidal LPG tank (27 L equivalent) 565/180, includes multivalve"
   },
   {
    "titulo": "Manómetro GNC AEB 806",
@@ -55,7 +63,9 @@
    "precio": 733.32,
    "url": "https://www.mercadolibre.com.mx/manometro-gnc-aeb-806/up/MLMU421974957",
    "imagen": "img/ml-mlmu421974957.webp",
-   "descripcion": "Manómetro con sensor de presión para sistemas de gas natural comprimido."
+   "descripcion": "Manómetro con sensor de presión para sistemas de gas natural comprimido.",
+   "titulo_en": "AEB 806 CNG pressure gauge",
+   "descripcion_en": "Pressure gauge with pressure sensor for compressed natural gas systems."
   },
   {
    "titulo": "Kit mantenimiento reductor GLP AT09 Nordic",
@@ -64,7 +74,8 @@
    "precio": 400,
    "url": "https://www.mercadolibre.com.mx/kit-de-reacondicionamiento-reductor-glp-at09-nordic/up/MLMU3975011664",
    "imagen": "img/p122.webp",
-   "descripcion": ""
+   "descripcion": "",
+   "titulo_en": "AT09 Nordic LPG reducer maintenance kit"
   },
   {
    "titulo": "Regulador de flujo gas 19/19",
@@ -73,7 +84,9 @@
    "precio": 237.02,
    "url": "https://www.mercadolibre.com.mx/regulador-de-flujo-de-gas-1919-aluminio/up/MLMU3917862280",
    "imagen": "img/p38.webp",
-   "descripcion": "Conexiones de 19 mm (entrada y salida): Ideal para mangueras de alto caudal, compatible con instalaciones exigentes de gas vehicular o estacionario. • Cuerpo de aluminio resistente: Fabricado con materiales de alta durabilidad, diseñado para soportar uso conti"
+   "descripcion": "Conexiones de 19 mm (entrada y salida): Ideal para mangueras de alto caudal, compatible con instalaciones exigentes de gas vehicular o estacionario. • Cuerpo de aluminio resistente: Fabricado con materiales de alta durabilidad, diseñado para soportar uso conti",
+   "titulo_en": "19/19 gas flow regulator",
+   "descripcion_en": "19 mm connections (inlet and outlet): Ideal for high-flow hoses, compatible with demanding vehicle or stationary gas installations. • Sturdy aluminum body: Made from highly durable materials, designed to withstand continuous use"
   },
   {
    "titulo": "Tanque cilíndrico corto de GLP de 80 lts (64 lts eq) 360/880 incluye multiválvula, protector MV y sensor de nivel",
@@ -82,7 +95,8 @@
    "precio": 5200.89,
    "url": "https://www.mercadolibre.com.mx/tanque-cilindrico-glp-80-lts-corto-con-multivalvulas-step/up/MLMU3751554796",
    "imagen": "img/p109.webp",
-   "descripcion": ""
+   "descripcion": "",
+   "titulo_en": "80 L short cylindrical LPG tank (64 L equivalent) 360/880, includes multivalve, MV guard and level sensor"
   },
   {
    "titulo": "Kit de tubería flexible termoplástica GLP autogás 6 m × 6 mm",
@@ -91,7 +105,8 @@
    "precio": 1200,
    "url": "https://www.mercadolibre.com.mx/kit-de-tuberia-flexible-termoplastica-glp-autogas-6mts-x-6mm/up/MLMU414332383",
    "imagen": "img/ml-tuberia.webp",
-   "descripcion": ""
+   "descripcion": "",
+   "titulo_en": "6 m × 6 mm thermoplastic flexible LPG autogas tubing kit"
   },
   {
    "titulo": "Tubo vertical/codo LTM 8 mm",
@@ -100,7 +115,9 @@
    "precio": 180,
    "url": "https://www.mercadolibre.com.mx/tubo-verticalcodo-ltm-8mm-para-gas-lp/up/MLMU3950994804",
    "imagen": "img/ml-mlmu3950994804.webp",
-   "descripcion": "Conector tipo codo LTM de 8 mm para instalaciones de gas LP vehicular."
+   "descripcion": "Conector tipo codo LTM de 8 mm para instalaciones de gas LP vehicular.",
+   "titulo_en": "LTM 8 mm elbow fitting",
+   "descripcion_en": "LTM 8 mm elbow connector for vehicle LPG installations."
   },
   {
    "titulo": "Tubo vertical/codo LTM 6 mm",
@@ -109,7 +126,8 @@
    "precio": 172,
    "url": "https://www.mercadolibre.com.mx/tubo-verticalcodo-ltm-6mm-para-gas-lp/up/MLMU3953277370",
    "imagen": "img/p40.webp",
-   "descripcion": ""
+   "descripcion": "",
+   "titulo_en": "LTM 6 mm elbow fitting"
   },
   {
    "titulo": "Electroválvula de alta presión",
@@ -118,7 +136,9 @@
    "precio": 505.33,
    "url": "https://www.mercadolibre.com.mx/electrovalvula-de-alta-presion-con-cuerpo-de-laton-forjado/up/MLMU3932337920",
    "imagen": "img/p118.webp",
-   "descripcion": "Electroválvula de alta presión cuerpo en latón forjado conforme a los estándares ISO15500 adecuado para conexión de manómetro G 1/4\" con filtro integrado Peso 0.5 kg Presión máxima de entrada 26 MPa Temperatura de ejercicio-40°C/+120°C Tensión de alimentación "
+   "descripcion": "Electroválvula de alta presión cuerpo en latón forjado conforme a los estándares ISO15500 adecuado para conexión de manómetro G 1/4\" con filtro integrado Peso 0.5 kg Presión máxima de entrada 26 MPa Temperatura de ejercicio-40°C/+120°C Tensión de alimentación ",
+   "titulo_en": "High-pressure solenoid valve",
+   "descripcion_en": "High-pressure solenoid valve with forged brass body compliant with ISO15500 standards, suitable for G 1/4\" pressure-gauge connection with integrated filter. Weight 0.5 kg. Maximum inlet pressure 26 MPa. Operating temperature -40°C/+120°C. Supply voltage "
   },
   {
    "titulo": "Manguera termo 8 mm GLP 2 m con conectores rectos y codo",
@@ -127,7 +147,8 @@
    "precio": 850.33,
    "url": "https://www.mercadolibre.com.mx/2-mts-mangera-termo-8mm-glp-con-2-conectores-rectos-y-2-codo/up/MLMU421358761",
    "imagen": "img/ml-manguera.webp",
-   "descripcion": ""
+   "descripcion": "",
+   "titulo_en": "2 m 8 mm LPG thermo hose with straight and elbow connectors"
   },
   {
    "titulo": "Multiválvula AT02 Sprint h180/190 30°",
@@ -136,7 +157,8 @@
    "precio": 1625.52,
    "url": "https://www.mercadolibre.com.mx/multivalvula-at02-sprint-lpgh180190-30/up/MLMU3925335217",
    "imagen": "img/p119.webp",
-   "descripcion": ""
+   "descripcion": "",
+   "titulo_en": "AT02 Sprint h180/190 30° multivalve"
   },
   {
    "titulo": "Tubo vertical LTM 8 mm",
@@ -145,7 +167,9 @@
    "precio": 192,
    "url": "https://www.mercadolibre.com.mx/tubo-vertical-ltm-8mm-para-gas-lp/up/MLMU3952629082",
    "imagen": "img/ml-mlmu3952629082.webp",
-   "descripcion": "Conector recto LTM de 8 mm para instalaciones de gas LP vehicular."
+   "descripcion": "Conector recto LTM de 8 mm para instalaciones de gas LP vehicular.",
+   "titulo_en": "LTM 8 mm straight fitting",
+   "descripcion_en": "LTM 8 mm straight connector for vehicle LPG installations."
   },
   {
    "titulo": "Tubo vertical LTM 6 mm",
@@ -154,7 +178,9 @@
    "precio": 139,
    "url": "https://www.mercadolibre.com.mx/tubo-vertical-ltm-6mm-para-gas-lp/up/MLMU3953857488",
    "imagen": "img/ml-mlmu3953857488.webp",
-   "descripcion": "Conector recto LTM de 6 mm para instalaciones de gas LP vehicular."
+   "descripcion": "Conector recto LTM de 6 mm para instalaciones de gas LP vehicular.",
+   "titulo_en": "LTM 6 mm straight fitting",
+   "descripcion_en": "LTM 6 mm straight connector for vehicle LPG installations."
   },
   {
    "titulo": "Kit mantenimiento reductor GLP AT09 Nordic XP",
@@ -163,7 +189,9 @@
    "precio": 503,
    "url": "https://www.mercadolibre.com.mx/kit-mantenimiento-reductor-glp-at09-nordic-xp/up/MLMU3971668754",
    "imagen": "img/ml-mlmu3971668754.webp",
-   "descripcion": "Kit de reparación con diafragmas y empaques para reductor de gas LP Tomasetto AT09 Nordic XP."
+   "descripcion": "Kit de reparación con diafragmas y empaques para reductor de gas LP Tomasetto AT09 Nordic XP.",
+   "titulo_en": "AT09 Nordic XP LPG reducer maintenance kit",
+   "descripcion_en": "Repair kit with diaphragms and gaskets for the Tomasetto AT09 Nordic XP LPG reducer."
   },
   {
    "titulo": "Bici eléctrica EV‑Tech 500 W negra Firecracker",
@@ -172,7 +200,8 @@
    "precio": 18399.62,
    "url": "https://www.mercadolibre.com.mx/bici-electrica-ev-tech-500w-negra-firecracker/up/MLMU3789566839",
    "imagen": "img/ml-bici-negra.webp",
-   "descripcion": ""
+   "descripcion": "",
+   "titulo_en": "EV‑Tech 500 W electric bike, black Firecracker"
   },
   {
    "titulo": "Switch conmutador EG carburetor",
@@ -181,7 +210,9 @@
    "precio": 316.92,
    "url": "https://www.mercadolibre.com.mx/switch-conmutador-eg-carburetor/up/MLMU3175870629",
    "imagen": "img/ml-mlmu3175870629.webp",
-   "descripcion": "Conmutador EuropeGAS para sistemas carburados de gas LP o gas natural: cambio de combustible e indicador de nivel."
+   "descripcion": "Conmutador EuropeGAS para sistemas carburados de gas LP o gas natural: cambio de combustible e indicador de nivel.",
+   "titulo_en": "EG carburetor switch",
+   "descripcion_en": "EuropeGAS switch for carbureted LPG or natural gas systems: fuel changeover and level indicator."
   },
   {
    "titulo": "Kit mantenimiento reductor CNG AT12",
@@ -190,7 +221,9 @@
    "precio": 400,
    "url": "https://www.mercadolibre.com.mx/kit-mantenimiento-reductor-cng-at12/up/MLMU3962702757",
    "imagen": "img/ml-mlmu3962702757.webp",
-   "descripcion": "Kit de reparación con diafragmas y empaques para reductor de gas natural Tomasetto AT12."
+   "descripcion": "Kit de reparación con diafragmas y empaques para reductor de gas natural Tomasetto AT12.",
+   "titulo_en": "AT12 CNG reducer maintenance kit",
+   "descripcion_en": "Repair kit with diaphragms and gaskets for the Tomasetto AT12 natural gas reducer."
   },
   {
    "titulo": "Válvula carga remota tanque de carburación",
@@ -199,7 +232,8 @@
    "precio": 496,
    "url": "https://www.mercadolibre.com.mx/valvula-tanque-carburado-carma-remota/p/MLM2089922671",
    "imagen": "img/p130.webp",
-   "descripcion": ""
+   "descripcion": "",
+   "titulo_en": "Remote filling valve for carbureted-system tank"
   },
   {
    "titulo": "Bici eléctrica EV‑Tech 500 W azul Elegant",
@@ -208,7 +242,8 @@
    "precio": 18399.62,
    "url": "https://www.mercadolibre.com.mx/bici-electrica-ev-tech-500w-azul-elegant/up/MLMU3789840553",
    "imagen": "img/ml-bici-azul.webp",
-   "descripcion": ""
+   "descripcion": "",
+   "titulo_en": "EV‑Tech 500 W electric bike, blue Elegant"
   },
   {
    "titulo": "Pasamuros para conversiones a gas natural",
@@ -217,7 +252,9 @@
    "precio": 80,
    "url": "https://www.mercadolibre.com.mx/pasamuros-para-conversiones-gas-natural-vehicular/up/MLMU423031952",
    "imagen": "img/ml-mlmu423031952.webp",
-   "descripcion": "Pasamuros (par) para sellar el paso de tuberías en conversiones vehiculares a gas natural."
+   "descripcion": "Pasamuros (par) para sellar el paso de tuberías en conversiones vehiculares a gas natural.",
+   "titulo_en": "Bulkhead fittings for natural gas conversions",
+   "descripcion_en": "Bulkhead fittings (pair) to seal tubing pass-throughs in natural gas vehicle conversions."
   },
   {
    "titulo": "Soporte magnético para celular rotación 360° (3 pzas)",
@@ -226,7 +263,9 @@
    "precio": 484,
    "url": "https://www.mercadolibre.com.mx/soporte-magnetico-tel-rot360-para-auto-3-pzas-/up/MLMU3982452847",
    "imagen": "img/ml-mlmu3982452847.webp",
-   "descripcion": "Soporte magnético para teléfono en el auto con rotación de 360°, paquete de 3 piezas."
+   "descripcion": "Soporte magnético para teléfono en el auto con rotación de 360°, paquete de 3 piezas.",
+   "titulo_en": "360° rotating magnetic phone holder (3 pcs)",
+   "descripcion_en": "Magnetic car phone holder with 360° rotation, pack of 3."
   },
   {
    "titulo": "T para manómetro vertical M12x1/G1/4/M12x1",
@@ -235,7 +274,9 @@
    "precio": 227.43,
    "url": "https://www.mercadolibre.com.mx/t-para-manometro-vertical-m12x1g14m12x1-laton/up/MLMU3178695470",
    "imagen": "img/ml-mlmu3178695470.webp",
-   "descripcion": "Conector en T de latón para instalar el manómetro en la línea de alta presión."
+   "descripcion": "Conector en T de latón para instalar el manómetro en la línea de alta presión.",
+   "titulo_en": "Vertical pressure-gauge tee M12x1/G1/4/M12x1",
+   "descripcion_en": "Brass tee connector for installing the pressure gauge on the high-pressure line."
   },
   {
    "titulo": "Accesorios de montaje multiválvula AT02",
@@ -244,7 +285,9 @@
    "precio": 40,
    "url": "https://www.mercadolibre.com.mx/accesorios-de-montaje-multivalvula-at02/up/MLMU3964825182",
    "imagen": "img/ml-mlmu3964825182.webp",
-   "descripcion": "Juego de tornillos, tuercas y bicónicos para montar la multiválvula AT02."
+   "descripcion": "Juego de tornillos, tuercas y bicónicos para montar la multiválvula AT02.",
+   "titulo_en": "AT02 multivalve mounting accessories",
+   "descripcion_en": "Set of screws, nuts and ferrules for mounting the AT02 multivalve."
   },
   {
    "titulo": "Cilindro GNC 121 L Vitkovice con válvula",
@@ -253,7 +296,8 @@
    "precio": 11500.17,
    "url": "https://www.mercadolibre.com.mx/cilindro-gnc-121lts-marca-vitkovice-incluye-valvula-cilindro/up/MLMU929238038",
    "imagen": "img/ml-cilindro.webp",
-   "descripcion": ""
+   "descripcion": "",
+   "titulo_en": "Vitkovice 121 L CNG cylinder with valve"
   },
   {
    "titulo": "Bicono virola galvanizada 6 mm",
@@ -262,7 +306,9 @@
    "precio": 35,
    "url": "https://www.mercadolibre.com.mx/bicono-virola-galvanizada-6mm/up/MLMU420960748",
    "imagen": "img/ml-mlmu420960748.webp",
-   "descripcion": "Bicono (virola) galvanizado para tubería de 6 mm en instalaciones de gas."
+   "descripcion": "Bicono (virola) galvanizado para tubería de 6 mm en instalaciones de gas.",
+   "titulo_en": "6 mm galvanized ferrule",
+   "descripcion_en": "Galvanized ferrule for 6 mm tubing in gas installations."
   },
   {
    "titulo": "T igual para agua 16-8-16 aluminio",
@@ -271,7 +317,9 @@
    "precio": 46.53,
    "url": "https://www.mercadolibre.com.mx/t-igual-para-agua-16-8-16-aluminio/up/MLMU3169650226",
    "imagen": "img/ml-mlmu3169650226.webp",
-   "descripcion": "Conector en T de aluminio para la línea de agua del reductor (16-8-16 mm)."
+   "descripcion": "Conector en T de aluminio para la línea de agua del reductor (16-8-16 mm).",
+   "titulo_en": "Aluminum equal water tee 16-8-16",
+   "descripcion_en": "Aluminum tee connector for the reducer water line (16-8-16 mm)."
   },
   {
    "titulo": "Panel de control de llenado GNC NGV1",
@@ -280,7 +328,9 @@
    "precio": 29929,
    "url": "https://www.mercadolibre.com.mx/panel-de-control-de-llenado-gnc-ngv1/up/MLMU3908389307",
    "imagen": "img/ml-mlmu3908389307.webp",
-   "descripcion": "Panel de llenado para sistemas de gas natural comprimido con toma NGV1, manómetro y válvulas de control."
+   "descripcion": "Panel de llenado para sistemas de gas natural comprimido con toma NGV1, manómetro y válvulas de control.",
+   "titulo_en": "CNG NGV1 filling control panel",
+   "descripcion_en": "Filling panel for compressed natural gas systems with NGV1 receptacle, pressure gauge and control valves."
   },
   {
    "titulo": "Catalizador universal",
@@ -289,7 +339,8 @@
    "precio": 4507.47,
    "url": "https://www.mercadolibre.com.mx/catalizador-universal-25/up/MLMU3821808533",
    "imagen": "img/p97.webp",
-   "descripcion": ""
+   "descripcion": "",
+   "titulo_en": "Universal catalytic converter"
   },
   {
    "titulo": "Filtro GNC/GLP doble FL01Y 12/12",
@@ -298,7 +349,9 @@
    "precio": 259,
    "url": "https://www.mercadolibre.com.mx/filtro-gncglp-doble-fl01y-1212/up/MLMU5064501419",
    "imagen": "img/ml-mlmu5064501419.webp",
-   "descripcion": "Filtro de fase gaseosa EuropeGAS con doble salida 12/12 mm para gas LP y gas natural."
+   "descripcion": "Filtro de fase gaseosa EuropeGAS con doble salida 12/12 mm para gas LP y gas natural.",
+   "titulo_en": "FL01Y 12/12 dual CNG/LPG filter",
+   "descripcion_en": "EuropeGAS gas-phase filter with dual 12/12 mm outlet for LPG and natural gas."
   },
   {
    "titulo": "Panel de control de llenado NGV1 + NGV2",
@@ -307,7 +360,9 @@
    "precio": 77814,
    "url": "https://www.mercadolibre.com.mx/panel-de-control-de-llenado-tipo-ngv1ngv2/up/MLMU3911141661",
    "imagen": "img/ml-mlmu3911141661.webp",
-   "descripcion": "Panel de llenado para sistemas de gas natural comprimido con doble toma NGV1 y NGV2, manómetro y válvulas de control."
+   "descripcion": "Panel de llenado para sistemas de gas natural comprimido con doble toma NGV1 y NGV2, manómetro y válvulas de control.",
+   "titulo_en": "NGV1 + NGV2 filling control panel",
+   "descripcion_en": "Filling panel for compressed natural gas systems with dual NGV1 and NGV2 receptacles, pressure gauge and control valves."
   },
   {
    "titulo": "Panel llenado CNG NGV2",
@@ -316,7 +371,9 @@
    "precio": 64645,
    "url": "https://www.mercadolibre.com.mx/panel-de-control-de-llenado-gnc-tipo-ngv2/up/MLMU3908724751",
    "imagen": "img/p11.webp",
-   "descripcion": "PANEL DE CONTROL Y MONITOREO PARA SISTEMA CNG/GNV Panel metálico de operación para sistemas de Gas Natural Comprimido (CNG/GNV), equipado con manómetro analógico de presión, válvulas manuales de control y conexión de servicio OMB. Diseñado para aplicaciones de"
+   "descripcion": "PANEL DE CONTROL Y MONITOREO PARA SISTEMA CNG/GNV Panel metálico de operación para sistemas de Gas Natural Comprimido (CNG/GNV), equipado con manómetro analógico de presión, válvulas manuales de control y conexión de servicio OMB. Diseñado para aplicaciones de",
+   "titulo_en": "CNG NGV2 filling panel",
+   "descripcion_en": "CONTROL AND MONITORING PANEL FOR CNG SYSTEMS Metal operating panel for Compressed Natural Gas (CNG) systems, equipped with an analog pressure gauge, manual control valves and OMB service connection. Designed for applications of"
   },
   {
    "titulo": "Kit mantenimiento reductor CNG AT04",
@@ -325,7 +382,9 @@
    "precio": 400,
    "url": "https://www.mercadolibre.com.mx/kit-mantenimiento-reductor-cng-at04/up/MLMU3965450714",
    "imagen": "img/ml-mlmu3965450714.webp",
-   "descripcion": "Kit de reparación con diafragmas y empaques para reductor de gas natural Tomasetto AT04."
+   "descripcion": "Kit de reparación con diafragmas y empaques para reductor de gas natural Tomasetto AT04.",
+   "titulo_en": "AT04 CNG reducer maintenance kit",
+   "descripcion_en": "Repair kit with diaphragms and gaskets for the Tomasetto AT04 natural gas reducer."
   },
   {
    "titulo": "Aceite Raloy 20W50 JASO MA2 para motocicleta 4T mineral API SL",
@@ -334,7 +393,8 @@
    "precio": 290,
    "url": "https://www.mercadolibre.com.mx/aceite-raloy-20w50-jaso-ma2-motocicleta-4t-mineral-api-sl/p/MLM24730677",
    "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_936321-MLA99833755911_112025-E.webp",
-   "descripcion": ""
+   "descripcion": "",
+   "titulo_en": "Raloy 20W50 JASO MA2 4-stroke motorcycle mineral oil API SL"
   },
   {
    "titulo": "Aceite Raloy 5W30 sintético Dexos (1 litro)",
@@ -343,7 +403,8 @@
    "precio": 250.33,
    "url": "https://www.mercadolibre.com.mx/aceite-5w30-sintetico-dexos-raloy-litro/p/MLM27219269",
    "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_884967-MLA103478588404_012026-E.webp",
-   "descripcion": ""
+   "descripcion": "",
+   "titulo_en": "Raloy 5W30 synthetic Dexos oil (1 liter)"
   },
   {
    "titulo": "Aceite Raloy Diesel Power SAE 15W40 API CI-4 Plus (cubeta 19 L)",
@@ -352,7 +413,9 @@
    "precio": 2200.67,
    "url": "https://www.mercadolibre.com.mx/aceite-raloy-diesel-power-sae-15w40-api-ci4-plus-cubeta-19l/p/MLM24512145",
    "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_862729-MLA104560304616_012026-E.webp",
-   "descripcion": "Aceite para motores diésel de servicio pesado, SAE 15W40 API CI-4 Plus, en cubeta de 19 litros."
+   "descripcion": "Aceite para motores diésel de servicio pesado, SAE 15W40 API CI-4 Plus, en cubeta de 19 litros.",
+   "titulo_en": "Raloy Diesel Power SAE 15W40 API CI-4 Plus oil (19 L pail)",
+   "descripcion_en": "Heavy-duty diesel engine oil, SAE 15W40 API CI-4 Plus, in a 19-liter pail."
   },
   {
    "titulo": "Tambo de aceite lubricante industrial Raloy 200 litros",
@@ -361,7 +424,8 @@
    "precio": 18500,
    "url": "https://www.mercadolibre.com.mx/tambo-de-aceite-lubricante-industrial-raloy-200-litros/up/MLMU6045692585",
    "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_694427-MLM122739676851_112026-E.webp",
-   "descripcion": ""
+   "descripcion": "",
+   "titulo_en": "Raloy industrial lubricating oil drum, 200 liters"
   },
   {
    "titulo": "Filtro EG-Spinner GNC/LPG 12/12",
@@ -370,7 +434,8 @@
    "precio": 404.79,
    "url": "https://www.mercadolibre.com.mx/filtro-eg-spinner-gnclpg-1212/up/MLMU3032508872",
    "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_947731-MLM82638570241_022025-E.webp",
-   "descripcion": ""
+   "descripcion": "",
+   "titulo_en": "EG-Spinner CNG/LPG 12/12 filter"
   },
   {
    "titulo": "Tubo de venteo metano Vale",
@@ -379,7 +444,8 @@
    "precio": 123.38,
    "url": "https://www.mercadolibre.com.mx/tubo-de-venteo-metano-vale/up/MLMU421871363",
    "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_895512-MLM72340126261_102023-E.webp",
-   "descripcion": ""
+   "descripcion": "",
+   "titulo_en": "Vale methane vent tube"
   }
  ]
 }

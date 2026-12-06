@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-11-29T19:03:29-06:00",
+ "actualizado": "2026-12-05T23:55:00-06:00",
  "fuente": "Mercado Libre · ENERALT-MOVILIDAD SUSTENTABLE (publicados en la tienda)",
- "total": 41,
+ "total": 42,
  "productos": [
   {
    "titulo": "Filtro primario reductor LPG",
    "codigo": "RGAT2070",
    "categoria": "glp",
-   "precio": 100.32,
+   "precio": 99,
    "url": "https://www.mercadolibre.com.mx/filtro-primario-para-reductor-gas-lp/up/MLMU403793084",
    "imagen": "img/p116.webp",
    "descripcion": "Realiza un mantenimiento preventivo confiable con el kit original Tomasetto Achille para reductores de GLP. Ideal para conservar el rendimiento del sistema de gas, este conjunto de piezas te permite mantener tu reductor en condiciones optimas, mejorando su fun"
@@ -25,7 +25,7 @@
    "titulo": "Tanque cilíndrico GLP 80 lts con multiválvula Step",
    "codigo": "TNCLGLP80315",
    "categoria": "glp",
-   "precio": 5500,
+   "precio": 5500.56,
    "url": "https://www.mercadolibre.com.mx/tanque-cilindrico-de-gas-lp-80-lts-con-multivalvula-step/up/MLMU414143779",
    "imagen": "img/ml-mlmu414143779.webp",
    "descripcion": "Tanque cilíndrico de 80 litros para gas LP vehicular, incluye multiválvula Step y accesorios."
@@ -34,7 +34,7 @@
    "titulo": "Sensor de nivel tipo 1090 T.A.",
    "codigo": "S1090T-O",
    "categoria": "ambos",
-   "precio": 258,
+   "precio": 258.18,
    "url": "https://www.mercadolibre.com.mx/sensor-de-nivel-glp-tipo-1090/up/MLMU3832404605",
    "imagen": "img/p72.webp",
    "descripcion": ""
@@ -43,7 +43,7 @@
    "titulo": "Tanque gas LP toroidal interno 34 lts (27 lts eq) 565/180, incluye multiválvula",
    "codigo": "TNGLPTI34565",
    "categoria": "glp",
-   "precio": 4050,
+   "precio": 4500,
    "url": "https://www.mercadolibre.com.mx/tanque-gas-lp-toroidal-interno-34lts-27lts-eq-565180/up/MLMU3933979281",
    "imagen": "img/p111.webp",
    "descripcion": ""
@@ -70,7 +70,7 @@
    "titulo": "Regulador de flujo gas 19/19",
    "codigo": "GZ-08-19/19",
    "categoria": "gnc",
-   "precio": 237,
+   "precio": 237.02,
    "url": "https://www.mercadolibre.com.mx/regulador-de-flujo-de-gas-1919-aluminio/up/MLMU3917862280",
    "imagen": "img/p38.webp",
    "descripcion": "Conexiones de 19 mm (entrada y salida): Ideal para mangueras de alto caudal, compatible con instalaciones exigentes de gas vehicular o estacionario. • Cuerpo de aluminio resistente: Fabricado con materiales de alta durabilidad, diseñado para soportar uso conti"
@@ -79,7 +79,7 @@
    "titulo": "Tanque cilíndrico corto de GLP de 80 lts (64 lts eq) 360/880 incluye multiválvula, protector MV y sensor de nivel",
    "codigo": "SC0136080L007",
    "categoria": "glp",
-   "precio": 5044,
+   "precio": 5200.89,
    "url": "https://www.mercadolibre.com.mx/tanque-cilindrico-glp-80-lts-corto-con-multivalvulas-step/up/MLMU3751554796",
    "imagen": "img/p109.webp",
    "descripcion": ""
@@ -115,7 +115,7 @@
    "titulo": "Electroválvula de alta presión",
    "codigo": "MVAT5901",
    "categoria": "gnc",
-   "precio": 505,
+   "precio": 505.33,
    "url": "https://www.mercadolibre.com.mx/electrovalvula-de-alta-presion-con-cuerpo-de-laton-forjado/up/MLMU3932337920",
    "imagen": "img/p118.webp",
    "descripcion": "Electroválvula de alta presión cuerpo en latón forjado conforme a los estándares ISO15500 adecuado para conexión de manómetro G 1/4\" con filtro integrado Peso 0.5 kg Presión máxima de entrada 26 MPa Temperatura de ejercicio-40°C/+120°C Tensión de alimentación "
@@ -124,7 +124,7 @@
    "titulo": "Manguera termo 8 mm GLP 2 m con conectores rectos y codo",
    "codigo": "2MT8MMGLP",
    "categoria": "glp",
-   "precio": 850,
+   "precio": 850.33,
    "url": "https://www.mercadolibre.com.mx/2-mts-mangera-termo-8mm-glp-con-2-conectores-rectos-y-2-codo/up/MLMU421358761",
    "imagen": "img/ml-manguera.webp",
    "descripcion": ""
@@ -133,7 +133,7 @@
    "titulo": "Multiválvula AT02 Sprint h180/190 30°",
    "codigo": "MVAT0208.1",
    "categoria": "glp",
-   "precio": 1625,
+   "precio": 1625.52,
    "url": "https://www.mercadolibre.com.mx/multivalvula-at02-sprint-lpgh180190-30/up/MLMU3925335217",
    "imagen": "img/p119.webp",
    "descripcion": ""
@@ -169,7 +169,7 @@
    "titulo": "Bici eléctrica EV‑Tech 500 W negra Firecracker",
    "codigo": "bicielectricanegra-500W",
    "categoria": "ev",
-   "precio": 18399,
+   "precio": 18399.62,
    "url": "https://www.mercadolibre.com.mx/bici-electrica-ev-tech-500w-negra-firecracker/up/MLMU3789566839",
    "imagen": "img/ml-bici-negra.webp",
    "descripcion": ""
@@ -205,7 +205,7 @@
    "titulo": "Bici eléctrica EV‑Tech 500 W azul Elegant",
    "codigo": "elegantelectrica500W",
    "categoria": "ev",
-   "precio": 18399,
+   "precio": 18399.62,
    "url": "https://www.mercadolibre.com.mx/bici-electrica-ev-tech-500w-azul-elegant/up/MLMU3789840553",
    "imagen": "img/ml-bici-azul.webp",
    "descripcion": ""
@@ -250,7 +250,7 @@
    "titulo": "Cilindro GNC 121 L Vitkovice con válvula",
    "codigo": "CLGNC12LVLCL01",
    "categoria": "gnc",
-   "precio": 11500,
+   "precio": 11500.17,
    "url": "https://www.mercadolibre.com.mx/cilindro-gnc-121lts-marca-vitkovice-incluye-valvula-cilindro/up/MLMU929238038",
    "imagen": "img/ml-cilindro.webp",
    "descripcion": ""
@@ -286,7 +286,7 @@
    "titulo": "Catalizador universal",
    "codigo": "SC-DP662",
    "categoria": "otros",
-   "precio": 4507,
+   "precio": 4507.47,
    "url": "https://www.mercadolibre.com.mx/catalizador-universal-25/up/MLMU3821808533",
    "imagen": "img/p97.webp",
    "descripcion": ""
@@ -340,10 +340,19 @@
    "titulo": "Aceite Raloy 5W30 sintético Dexos (1 litro)",
    "codigo": "AC5W30SDR",
    "categoria": "otros",
-   "precio": 250,
+   "precio": 250.33,
    "url": "https://www.mercadolibre.com.mx/aceite-5w30-sintetico-dexos-raloy-litro/p/MLM27219269",
    "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_884967-MLA103478588404_012026-E.webp",
    "descripcion": ""
+  },
+  {
+   "titulo": "Aceite Raloy Diesel Power SAE 15W40 API CI-4 Plus (cubeta 19 L)",
+   "codigo": "ACRD15W40C19",
+   "categoria": "otros",
+   "precio": 2200.67,
+   "url": "https://www.mercadolibre.com.mx/aceite-raloy-diesel-power-sae-15w40-api-ci4-plus-cubeta-19l/p/MLM24512145",
+   "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_862729-MLA104560304616_012026-E.webp",
+   "descripcion": "Aceite para motores diésel de servicio pesado, SAE 15W40 API CI-4 Plus, en cubeta de 19 litros."
   },
   {
    "titulo": "Tambo de aceite lubricante industrial Raloy 200 litros",

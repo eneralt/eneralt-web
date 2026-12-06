@@ -972,6 +972,7 @@ footer h3{color:#fff;font-size:16px}
 
 
 
+
 <style id="lang-sw-css">.lang-sw{display:inline-flex;align-items:center;gap:2px;padding:3px;border-radius:999px;border:1px solid var(--line,#dfe6dc);background:var(--card,#fff)}.lang-sw a{display:inline-flex;align-items:center;gap:6px;padding:5px 10px;border-radius:999px;text-decoration:none;font-weight:800;font-size:13px;color:var(--mute,#5b6b60);line-height:1}.lang-sw a svg{border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.12)}.lang-sw a[aria-current]{background:#4fae2a;color:#fff}.lang-sw a:not([aria-current]):hover{background:rgba(79,174,42,.12)}@media(max-width:820px){.lang-sw{order:-1;margin-left:auto}.lang-sw a{padding:5px 8px;font-size:12px}}</style>
 </head>
 <body>
@@ -1003,6 +1004,7 @@ footer h3{color:#fff;font-size:16px}
     </a>
     <span class="spacer"></span>
     <nav class="lang-sw" aria-label="Idioma"><a href="/vehiculos-electricos" hreflang="es-MX" lang="es" title="Español (México)" aria-current="true"><svg viewBox="0 0 30 20" width="21" height="14" aria-hidden="true"><rect width="10" height="20" fill="#006847"/><rect x="10" width="10" height="20" fill="#fff"/><rect x="20" width="10" height="20" fill="#ce1126"/><circle cx="15" cy="10" r="2.6" fill="#8c5a2b"/></svg>ES</a><a href="/en/electric-vehicles" hreflang="en" lang="en" title="English"><svg viewBox="0 0 38 20" width="21" height="14" aria-hidden="true"><rect width="38" height="20" fill="#b22234"/><g fill="#fff"><rect y="1.54" width="38" height="1.54"/><rect y="4.62" width="38" height="1.54"/><rect y="7.7" width="38" height="1.54"/><rect y="10.78" width="38" height="1.54"/><rect y="13.86" width="38" height="1.54"/><rect y="16.94" width="38" height="1.54"/></g><rect width="15.2" height="10.78" fill="#3c3b6e"/></svg>EN</a></nav>
+    
     
     
     
@@ -1055,8 +1057,8 @@ footer h3{color:#fff;font-size:16px}
 <div class="band"><div class="wrap"><div class="ev-grid">
 <a class="ev-card" href="/conversion-autos-clasicos-a-electricos"><img class="" src="img/ev-evg-vocho.webp" alt="Vocho eléctrico" loading="lazy"><div><span>Conversión</span><h4>Conversión de clásicos a eléctricos</h4><p>Hasta 100 km de autonomía estimada*</p></div></a>
 <a class="ev-card" href="/vagoneta-electrica-0km"><img class="" src="img/ev-van-main.webp" alt="Vagoneta eléctrica" loading="lazy"><div><span>0 km</span><h4>Vagoneta 100% eléctrica</h4><p>Hasta 330 km · 100 km/h</p></div></a>
-<a class="ev-card" href="/bicicletas-motos-electricas"><img class="" src="img/ev-m-alpha.webp" alt="Moto eléctrica Alpha" loading="lazy"><div><span>Movilidad</span><h4>Bicis y motos eléctricas</h4><p>5 modelos · desde $13,500 + IVA</p></div></a>
-<a class="ev-card" href="/aviloo-diagnostico-baterias"><img class="" src="img/ev-av-hero.webp" alt="AVILOO" loading="lazy"><div><span>Diagnóstico · AVILOO</span><h4>Diagnóstico de baterías</h4><p>Desde $1,500 + IVA · Tu primer Flash Test gratis</p></div></a>
+<a class="ev-card" href="/bicicletas-motos-electricas"><img class="" src="img/ev-m-alpha.webp" alt="Moto eléctrica Alpha" loading="lazy"><div><span>Movilidad</span><h4>Bicis y motos eléctricas</h4><p>5 modelos · desde $13,500 MXN + IVA</p></div></a>
+<a class="ev-card" href="/aviloo-diagnostico-baterias"><img class="" src="img/ev-av-hero.webp" alt="AVILOO" loading="lazy"><div><span>Diagnóstico · AVILOO</span><h4>Diagnóstico de baterías</h4><p>Desde $1,500 MXN + IVA · Tu primer Flash Test gratis</p></div></a>
 </div></div></div><div class="band ev-cta"><div class="wrap ev-ctagrid"><div><h3>Movilidad y energía sin límites</h3><p>Lago Chapala 61, Col. Anáhuac, C.P. 11320, CDMX · info@eneralt.com.mx · contacto@gazo.com.mx</p></div><ul><li>WhatsApp +52 55 1949 5778</li><li>Asesoras de ventas +52 56 5105 0063 · +52 55 3034 5369</li><li>Oficina +52 55 8843 7965</li></ul><a class="btn ev-b" href="https://wa.me/525519495778?text=Hola%20EV%20Green%2C%20quiero%20informaci%C3%B3n" target="_blank" rel="noopener">Escríbenos por WhatsApp</a></div></div></section>
 
 
@@ -1105,7 +1107,7 @@ const CAT={all:'Todas',glp:'Gas LP',gnc:'Gas natural',ambos:'GNV y GLP',otros:'A
 const ICON={glp:'i-tank',gnc:'i-valve',ambos:'i-valve',otros:'i-valve',ev:'i-bike'};
 const STORE='https://listado.mercadolibre.com.mx/pagina/energiasalternasonline/';
 const DESC=0.15;
-const fmt=n=>'$'+n.toLocaleString('es-MX',{minimumFractionDigits:2,maximumFractionDigits:2});
+const fmt=n=>'$'+n.toLocaleString('es-MX',{minimumFractionDigits:2,maximumFractionDigits:2})+' MXN';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const card=p=>{const [t,c,k,pr,u,i,d]=p;const dir=Math.round(pr*(1-DESC)*100)/100;const net=Math.round(dir/1.16*100)/100;const wa='https://wa.me/525519495778?text='+encodeURIComponent('Hola Eneralt, quiero comprar directo en sucursal (15% de descuento): '+t+(c?' (código '+c+')':'')+' — '+fmt(Math.round(pr*(1-DESC)/1.16*100)/100)+' + IVA');
 return `<article class="prod"><div class="ph"><span class="tag">${CAT[k]}</span><img loading="lazy" alt="${esc(t)}" src="${esc(i)}" data-i="${ICON[k]}"></div><div class="bd"><h3 title="${esc(t)}">${esc(t)}</h3>${c?`<span class="code">Código ${esc(c)}</span>`:''}${d?`<p class="ds">${esc(d)}</p>`:''}
@@ -1152,7 +1154,7 @@ document.querySelectorAll('[data-svc]').forEach(el=>{const v=SV[el.dataset.svc];
  ${v.steps?`<h3 style="margin:28px 0 14px">Cómo funciona</h3><ol class="steps">${v.steps.map((x,i)=>`<li><i>${i+1}</i><div><b>${x[0]}</b><p>${x[1]}</p></div></li>`).join('')}</ol>`:''}
  <div class="price-box"><div><h3>Precios</h3><p style="margin:4px 0 0;color:var(--mute)">Lista de precios próximamente. Pide tu cotización sin compromiso.</p></div><a class="btn g" href="${waL(v.w)}">Cotizar ${v.n}</a></div>
  ${v.note?`<p class="note">${v.note}</p>`:''}`});
-document.getElementById('svcs').innerHTML=[['oxytech',{bg:'linear-gradient(135deg,#111,#3d7a12)',ey:'Descarbonización de motores',n:'Oxyhtech',t:'Descarbonización con oxihidrógeno (HHO) desde $2,500 + IVA'}],['iceblow',{bg:'linear-gradient(135deg,#0a1a33,#1d5fe0)',ey:'Limpieza criogénica con hielo seco',n:'IceBlow',t:'Equipo Gear Mini y servicio de limpieza criogénica'}]].map(([k,v])=>`<a class="svc-card" href="${SL[k]||'#'+k}" style="background:${v.bg}"><span class="eyebrow" style="font-weight:800;opacity:.85">${v.ey}</span><h3>${v.n}</h3><p>${v.t}</p><b>Ver detalle →</b></a>`).join('');
+document.getElementById('svcs').innerHTML=[['oxytech',{bg:'linear-gradient(135deg,#111,#3d7a12)',ey:'Descarbonización de motores',n:'Oxyhtech',t:'Descarbonización con oxihidrógeno (HHO) desde $2,500 MXN + IVA'}],['iceblow',{bg:'linear-gradient(135deg,#0a1a33,#1d5fe0)',ey:'Limpieza criogénica con hielo seco',n:'IceBlow',t:'Equipo Gear Mini y servicio de limpieza criogénica'}]].map(([k,v])=>`<a class="svc-card" href="${SL[k]||'#'+k}" style="background:${v.bg}"><span class="eyebrow" style="font-weight:800;opacity:.85">${v.ey}</span><h3>${v.n}</h3><p>${v.t}</p><b>Ver detalle →</b></a>`).join('');
 
 const SP=[
  ['Kits de conversión a gas LP','Kits electromecánicos para 4, 6 y 8 cilindros, inyección secuencial e inyección directa.','i-car','#4fae2a'],

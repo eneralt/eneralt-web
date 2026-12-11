@@ -1290,7 +1290,7 @@ const go=()=>{const hh=location.hash.slice(1);if(hh==='cotizar')return;if(hh&&SL
  const act=menu.querySelector('.cur>.top-i,[aria-current=page]');if(act&&narrow.matches)act.scrollIntoView({block:'nearest',inline:'center'});
  if(document.activeElement&&menu.contains(document.activeElement))document.activeElement.blur();window.scrollTo(0,0)};
 groups.forEach(g=>g.d.querySelector('.top-i').addEventListener('click',e=>{
- if(narrow.matches){if(!g.d.classList.contains('cur'))location.href=g.links[0][0];return}
+ {const t=g.d.dataset.ov==='servicios'?(location.pathname.indexOf('/en/')===0?'/en/car-care':'/servicios'):g.links[0][0],here=location.pathname.replace(/\/$/,'')===t.replace(/\/$/,'');if(!here&&!(narrow.matches&&g.d.classList.contains('cur'))){location.href=t;return}if(narrow.matches)return}
  const o=!g.d.classList.contains('open');closeAll();g.d.classList.toggle('open',o);e.currentTarget.setAttribute('aria-expanded',o)}));
 document.addEventListener('click',e=>{if(!e.target.closest('.dd'))closeAll()});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){const o=document.querySelector('.dd.open');closeAll();o&&o.querySelector('.top-i').focus()}});
